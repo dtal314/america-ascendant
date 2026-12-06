@@ -69,6 +69,10 @@ details.more summary:focus-visible,.xall:focus-visible,nav a:focus-visible{outli
 .mi ul{padding-left:1.1em;margin:0}.mi li{margin-bottom:8px}.mi p{margin:0 0 8px}
 .watch{background:var(--pink);border-radius:10px;padding:12px 16px;margin-top:20px!important}.watch b{color:var(--red);font-weight:600}
 .tb{border-collapse:collapse;width:100%;max-width:440px;font-size:16px}.tb th,.tb td{text-align:left;padding:8px 0;border-bottom:1px solid var(--line)}.tb th{font-weight:600;font-size:14px;color:var(--mute)}.tb .n{text-align:right;white-space:nowrap}.tb tbody tr:first-child td{font-weight:600}
+.tl{list-style:none;padding:0;margin:22px 0;border-left:2px solid var(--gold)}
+.tl li{position:relative;padding:0 0 18px 20px}
+.tl li::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.tl b{display:block;font:italic 500 20px/1.2 Newsreader,Georgia,serif;color:var(--blue)}
 .src{font-size:14px;color:var(--mute);margin-top:8px!important}
 .xall{font:500 14px "Instrument Sans",sans-serif;background:var(--card);border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:8px 16px;min-height:38px;cursor:pointer;margin-left:auto}
 .xall:hover{border-color:var(--gold)}
@@ -86,9 +90,9 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
 </head>
 <body>
 <header class="wrap">
-  <div class="mast"><div class="brand"><span class="mark" aria-hidden="true">A</span>America Ascendant</div><small>An essay &middot; December 2026 &middot; v2.0</small></div>
+  <div class="mast"><div class="brand"><span class="mark" aria-hidden="true">A</span>America Ascendant</div><small>An essay &middot; December 2026 &middot; v2.1</small></div>
   <nav aria-label="Sections">
-    <a href="#energy">Energy</a><a href="#ai">AI</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">In short</a><button class="xall" type="button" id="xall">Open all</button>
+    <a href="#energy">Energy</a><a href="#ai">AI</a><a href="#ai-bet">AI Conspiracy Bet</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">In short</a><button class="xall" type="button" id="xall">Open all</button>
   </nav>
 </header>
 <div class="flag" aria-hidden="true"></div>
@@ -174,6 +178,34 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
         <h3>Building the base at home</h3><ul><li>The 2022 CHIPS and Science Act put about $52.7 billion behind U.S. chip manufacturing and research, plus a 25 percent investment tax credit.</li><li>Leading chipmakers are building advanced fabs in Arizona, Texas, Ohio and New York.</li></ul>
         <h3>The honest caveat</h3><p>China is closing the gap on model quality. Open models such as DeepSeek showed in early 2025 that strong results are possible with less compute. America's lead is in money, chips, cloud and talent, not in a permanent monopoly on ideas.</p>
         <p class="watch"><b>What to watch:</b> electricity for data centers, export-control enforcement, and whether AI gains show up in U.S. productivity statistics.</p>
+      </div></details>
+    </section>
+
+    <section id="ai-bet">
+      <p class="kick">The paper trail</p>
+      <h2>The AI Conspiracy Bet</h2>
+      <p>American AI did not appear out of nowhere in 2022. It is the payoff of an eighty-year bet by the U.S. national security state on machine intelligence, renewed every time a rival frightened Washington: the Soviets in 1957, Japan in 1982, terrorism in 2001, China in 2017. Each round left a paper trail of written goals, named people and money voted by Congress.</p>
+      <p>The documents do not show one secret plan that saw ChatGPT coming. They show something more durable: the same goal held for eight decades, and the same pattern every time. Washington funds the risky early research, hands it to private industry, then buys it back as the military's customer. The internet took that path. AI is taking it now.</p>
+      <ol class="tl">
+        <li><b>1936 to 1945: the premise</b>Alan Turing describes the universal computing machine, then uses machines to break German codes. Norbert Wiener's wartime anti-aircraft work becomes cybernetics, the idea of self-steering machines. ENIAC is built to compute Army artillery tables. Vannevar Bush's <em>Science, the Endless Frontier</em> sets the model still in use: federal money, university labs, results that feed defense and industry.</li>
+        <li><b>1946 to 1958: the project gets a name</b>The Air Force creates RAND, where the first true AI program, the Logic Theorist, is written in 1955 and 1956. The SAGE air defense network trains a generation of programmers. In 1956 John McCarthy coins "artificial intelligence" for the Dartmouth workshop. The Navy funds the Perceptron, ancestor of today's neural networks. Sputnik prompts the creation of ARPA in February 1958.</li>
+        <li><b>1960 to 1975: the closest thing to a plan</b>J.C.R. Licklider publishes "Man-Computer Symbiosis" in 1960, a stated goal of humans and computers thinking together. In 1962 ARPA puts him in charge of its computing office, which funds MIT, Carnegie Mellon, Stanford and SRI for years with few strings. The same office funds ARPANET, the internet's ancestor. AI and the internet share one sponsor.</li>
+        <li><b>The intelligence agencies</b>The CIA's documented interest was machine translation and watching Moscow. Its declassified files include an assessment of Soviet AI research concluding the Soviet government and Party were backing it heavily. The CIA joined the Defense Department and the National Science Foundation in sponsoring the 1966 ALPAC review that cut U.S. machine translation funding.</li>
+        <li><b>1969 to 1975: Congress pulls back</b>The Mansfield Amendment requires defense research to show military relevance. Funding tightens and the first "AI winter" follows. Washington steered, but not always forward.</li>
+        <li><b>1983 to 1993: a written plan for machine intelligence</b>Alarmed by Japan's Fifth Generation project, DARPA launches the Strategic Computing Initiative. Its 1983 plan names three targets: a self-driving combat vehicle, an AI "Pilot's Associate" and an AI battle manager for a carrier group. More than $1 billion is spent. Most goals are missed, but Carnegie Mellon's Navlab self-driving work survives as an ancestor of today's autonomous cars.</li>
+        <li><b>1991 to 1999: the handoff</b>The High Performance Computing Act passes in 1991. The government shuts down NSFNET in 1995 and hands the backbone to private carriers. The 1997 White House Framework for Global Electronic Commerce declares the private sector will lead and the internet will be a global free-trade zone. In 1999 the CIA founds its own venture firm, In-Q-Tel, an early backer of Keyhole (later Google Earth) and Palantir.</li>
+        <li><b>2002 to 2005: data and autonomy</b>DARPA's Total Information Awareness program is defunded by Congress in 2003, with reporting later showing parts continued elsewhere. The DARPA Grand Challenges of 2004 and 2005 launch the self-driving car industry.</li>
+        <li><b>2014 to 2021: AI becomes declared strategy</b>The Pentagon's Third Offset Strategy makes AI and autonomy official doctrine against China and Russia. Project Maven applies AI to drone video in 2017. China announces its plan to lead the world in AI by 2030. Congress creates the National Security Commission on AI, chaired by Eric Schmidt; its 2021 final report calls for the U.S. to be "AI-ready by 2025."</li>
+        <li><b>2022 to 2025: the full apparatus</b>The CHIPS Act and chip export controls, executive orders on AI from both parties, a National Security Memorandum on AI in 2024, the AI Action Plan in July 2025, and in November 2025 the Genesis Mission, which directs the Energy Department to build a national AI platform from federal science data, with nuclear deterrence named as a priority.</li>
+      </ol>
+      <blockquote><p>Not a single secret plan. A standing bet, renewed in every crisis, and it paid.</p><cite>America Ascendant</cite></blockquote>
+      <div class="fc"><b>Outlook</b><p>The pattern holds: government seeds, industry scales, the Pentagon buys back. Expect AI to be treated less like a product and more like national infrastructure, the way energy and the internet already are.</p></div>
+      <details class="more"><summary>More info</summary><div class="mi">
+        <h3>What the record supports</h3><ul><li>A continuous U.S. government goal, from the 1950s on, of machine intelligence as a strategic asset.</li><li>Written plans at each stage: Licklider's symbiosis paper, the 1983 Strategic Computing plan, the Third Offset, the 2021 commission report, the 2025 executive orders.</li><li>Deliberate transfer to the private sector: the Bayh-Dole Act of 1980, the NSFNET handoff, the 1997 e-commerce framework, In-Q-Tel.</li></ul>
+        <h3>What it does not support</h3><ul><li>A single roadmap where planners knew where it would end. The record is full of failure: two AI winters, programs cut by Congress, Strategic Computing missing most targets.</li><li>Government credit for the 2012 deep learning breakthrough. That came mainly from university researchers, many in Canada, and from companies such as Google and OpenAI. Washington spent 2017 to 2023 catching up.</li></ul>
+        <h3>The open question</h3><p>The National Security Agency is the largest and most secretive buyer of computing and language technology in government, and its AI history remains almost entirely classified. If there is a hidden chapter, it is there.</p>
+        <h3>Where to read more</h3><ul><li>Paul Edwards, <em>The Closed World: Computers and the Politics of Discourse in Cold War America</em> (1996).</li><li>Arthur Norberg and Judy O'Neill, <em>Transforming Computer Technology: Information Processing for the Pentagon</em> (1996).</li><li>Alex Roland and Philip Shiman, <em>Strategic Computing: DARPA and the Quest for Machine Intelligence, 1983 to 1993</em> (2002).</li><li>Annie Jacobsen, <em>The Pentagon's Brain</em> (2015).</li><li>Primary sources: the <a href="https://www.cia.gov/readingroom/document/06731721">CIA reading room</a>, the <a href="https://apps.dtic.mil/sti/pdfs/ADA141982.pdf">1983 DARPA Strategic Computing plan</a>, and the <a href="https://www.govinfo.gov/content/pkg/FR-2025-11-28/html/2025-21665.htm">Genesis Mission order</a>.</li></ul>
+        <p class="watch"><b>What to watch:</b> declassification of NSA and CIA records from the 1980s and 1990s, and how much of the Genesis Mission platform ends up classified.</p>
       </div></details>
     </section>
 
@@ -266,7 +298,7 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
 </div>
 
 <footer class="wrap">
-  <p>America Ascendant &middot; v2.0 &middot; December 2026. Opinion, not investment advice.</p>
+  <p>America Ascendant &middot; v2.1 &middot; December 2026. Opinion, not investment advice.</p>
   <p>Sources named in text: Anthropic (Project Glasswing), TASS, Cybersecurity Dive, Fortune, U.S. Energy Information Administration, Stanford HAI AI Index 2025, U.S. Census Bureau construction spending, Bank for International Settlements Triennial Survey, IMF COFER, UN World Population Prospects, Congressional Budget Office, USDA, U.S. Army Corps of Engineers, CDC, Eurostat, Pew Research Center, Lawrence Berkeley National Laboratory, National Foundation for American Policy, Deloitte and The Manufacturing Institute. Figures are rounded and reflect the latest published data at time of writing.</p>
 </footer>
 <script>{const b=document.getElementById('xall'),ds=[...document.querySelectorAll('details.more')];
