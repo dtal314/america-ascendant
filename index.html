@@ -29,9 +29,10 @@ a{color:inherit}
 .brand{display:flex;align-items:center;gap:12px;font-weight:600;font-size:22px;letter-spacing:-.01em}
 .mark{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;font:italic 500 22px/1 Newsreader,Georgia,serif}
 .mast small{font-size:14px;color:var(--mute)}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;padding:8px 0}
-nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute);padding:8px 0}
-nav a:hover,nav a:focus-visible{color:var(--ink)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:12px 0}
+.navl{font-size:14px;font-weight:600;color:var(--gold);margin-right:4px}
+nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;min-height:36px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{border-color:var(--gold);background:var(--sky)}
 .flag{height:6px;background:linear-gradient(90deg,var(--pink) 0 50%,var(--sky) 50%)}
 .front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(28px,5vw,64px) 0;border-bottom:1px solid var(--line)}
 .kick{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 10px}
@@ -90,9 +91,9 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
 </head>
 <body>
 <header class="wrap">
-  <div class="mast"><div class="brand"><span class="mark" aria-hidden="true">A</span>America Ascendant</div><small>An essay &middot; December 2026 &middot; v2.1</small></div>
+  <div class="mast"><div class="brand"><span class="mark" aria-hidden="true">A</span>America Ascendant</div><small>An essay &middot; December 2026 &middot; v2.2</small></div>
   <nav aria-label="Sections">
-    <a href="#energy">Energy</a><a href="#ai">AI</a><a href="#ai-bet">AI Conspiracy Bet</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">In short</a><button class="xall" type="button" id="xall">Open all</button>
+    <span class="navl">Sections</span><a href="#energy">Energy</a><a href="#ai">AI</a><a href="#ai-bet">AI Conspiracy Bet</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">In short</a><button class="xall" type="button" id="xall">Open all</button>
   </nav>
 </header>
 <div class="flag" aria-hidden="true"></div>
@@ -298,7 +299,7 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
 </div>
 
 <footer class="wrap">
-  <p>America Ascendant &middot; v2.1 &middot; December 2026. Opinion, not investment advice.</p>
+  <p>America Ascendant &middot; v2.2 &middot; December 2026. Opinion, not investment advice.</p>
   <p>Sources named in text: Anthropic (Project Glasswing), TASS, Cybersecurity Dive, Fortune, U.S. Energy Information Administration, Stanford HAI AI Index 2025, U.S. Census Bureau construction spending, Bank for International Settlements Triennial Survey, IMF COFER, UN World Population Prospects, Congressional Budget Office, USDA, U.S. Army Corps of Engineers, CDC, Eurostat, Pew Research Center, Lawrence Berkeley National Laboratory, National Foundation for American Policy, Deloitte and The Manufacturing Institute. Figures are rounded and reflect the latest published data at time of writing.</p>
 </footer>
 <script>{const b=document.getElementById('xall'),ds=[...document.querySelectorAll('details.more')];
