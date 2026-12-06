@@ -15,7 +15,7 @@
    PICTURE: a rising red trend line climbing across a field of stars and stripes, drawn in SVG.
    COLOUR and TYPE: white paper, black ink, one hard red; Oswald condensed headlines, Source Serif body.
    LAYOUT: masthead rule, full-width front page, single reading column of trends, forecast boxes, risks, bottom line. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#111,#f1f1f1);--mute:light-dark(#555,#a9a9a9);--rule:light-dark(#111,#e9e9e9);--red:light-dark(#c8102e,#ff3b4f);--box:light-dark(#f3f3f3,#1b1b1d)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#111,#f1f1f1);--mute:light-dark(#555,#a9a9a9);--rule:light-dark(#111,#e9e9e9);--red:light-dark(#c8102e,#ff3b4f);--box:light-dark(#eef3fa,#172033);--sky:light-dark(#cfdcf0,#2a3a5c);--pink:light-dark(#fbe9ec,#2d1a20);--blue:light-dark(#2c4a7a,#a9c1e8);--navy:light-dark(#22375c,#141d31)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
@@ -26,10 +26,10 @@ a{color:inherit}
 .mast strong{font-size:clamp(26px,5vw,44px);font-weight:700;line-height:1}
 .mast strong span{color:var(--red)}
 .mast small{font-size:14px;color:var(--mute);letter-spacing:.02em}
-nav{display:flex;flex-wrap:wrap;gap:4px 18px;border-bottom:1px solid var(--rule);padding:8px 0}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;border-bottom:1px solid var(--rule);padding:8px 0}
 nav a{text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
 nav a:hover,nav a:focus-visible{color:var(--red)}
-.front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(24px,4vw,48px) 0;border-bottom:1px solid var(--rule)}
+.front{background:linear-gradient(100deg,transparent 40%,var(--box));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(24px,4vw,48px) 0;border-bottom:1px solid var(--rule)}
 .kick{color:var(--red);font-weight:700;font-size:16px;margin:0 0 8px}
 h1{font-size:clamp(44px,7.5vw,92px);line-height:.98;margin:0 0 18px;font-weight:700;text-wrap:balance}
 .deck{font-size:20px;line-height:1.45;margin:0 0 14px}
@@ -48,11 +48,28 @@ h2{font-size:clamp(30px,4.4vw,44px);line-height:1.05;margin:4px 0 14px;font-weig
 .stats strong{display:block;font:700 clamp(30px,4vw,40px)/1 Oswald,Impact,sans-serif;color:var(--red);white-space:nowrap}
 .stats span{font-size:14px;color:var(--mute);line-height:1.35;display:block;margin-top:6px}
 ul.risk{padding-left:1.1em}ul.risk li{margin-bottom:10px}
-.bottom{background:var(--ink);color:var(--bg);padding:clamp(28px,4vw,56px) 0;margin-top:56px}
-.bottom h2{color:var(--bg)}
+.bottom{background:var(--navy);color:#fff;padding:clamp(28px,4vw,56px) 0;margin-top:56px}
+.bottom h2{color:#fff}.bottom .kick{color:#f4b6bf}
 .bottom p{max-width:720px;font-size:19px}
 footer{padding:22px 0 40px;font-size:13px;color:var(--mute)}
 footer p{margin:4px 0;max-width:880px}
+details.more{margin-top:16px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+details.more summary{cursor:pointer;list-style:none;font:700 17px/1 Oswald,Impact,sans-serif;text-transform:uppercase;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--blue)}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"+";font-size:28px;color:var(--red);line-height:1}
+details.more[open] summary::after{content:"\2212"}
+details.more summary:hover,details.more summary:focus-visible{color:var(--red)}
+details.more summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.mi{padding:0 0 18px}
+.mi h3{font-size:20px;line-height:1.15;margin:20px 0 6px;font-weight:700;color:var(--blue)}
+.mi ul{padding-left:1.1em;margin:0}.mi li{margin-bottom:8px}.mi p{margin:0 0 8px}
+.watch{background:var(--pink);padding:12px 14px;margin-top:18px!important}.watch b{color:var(--red)}
+.tb{border-collapse:collapse;width:100%;max-width:420px;font-size:16px}.tb th,.tb td{text-align:left;padding:7px 0;border-bottom:1px solid var(--sky)}.tb .n{text-align:right;white-space:nowrap}
+.tb tbody tr:first-child td{font-weight:600}
+.src{font-size:14px;color:var(--mute);margin-top:8px!important}
+.xall{font:500 15px Oswald,Impact,sans-serif;text-transform:uppercase;background:none;border:1px solid var(--rule);color:inherit;padding:6px 12px;min-height:36px;cursor:pointer;margin-left:auto}
+.xall:hover,.xall:focus-visible{border-color:var(--red);color:var(--red)}
+.flag{height:9px;background:linear-gradient(var(--pink) 0 33%,transparent 33% 66%,var(--sky) 66%)}
 html{scroll-padding-top:16px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.draw{animation:none!important;stroke-dashoffset:0!important}}
 .draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:rise 2.2s ease-out .3s forwards}
@@ -62,11 +79,12 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
 </head>
 <body>
 <header class="wrap">
-  <div class="mast"><strong>The Ascendancy <span>Report</span></strong><small>Trend forecast &middot; December 2026 &middot; v1.0</small></div>
+  <div class="mast"><strong>The Ascendancy <span>Report</span></strong><small>Trend forecast &middot; December 2026 &middot; v1.1</small></div>
   <nav aria-label="Sections">
-    <a href="#energy">Energy</a><a href="#ai">AI</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">Bottom line</a>
+    <a href="#energy">Energy</a><a href="#ai">AI</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">Bottom line</a><button class="xall" type="button" id="xall">Open all</button>
   </nav>
 </header>
+<div class="flag" aria-hidden="true"></div>
 
 <main class="wrap">
   <div class="front">
@@ -79,13 +97,13 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
     <div class="fig" aria-hidden="true">
       <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid meet">
         <defs>
-          <pattern id="st" width="600" height="56" patternUnits="userSpaceOnUse"><rect width="600" height="28" fill="currentColor" opacity=".06"/></pattern>
+          <pattern id="st" width="600" height="56" patternUnits="userSpaceOnUse"><rect width="600" height="28" fill="#e8a0aa" opacity=".18"/></pattern>
           <symbol id="star" viewBox="-10 -10 20 20"><path d="M0-9 2.6-2.8 9.5-2.8 4-1.2 6 8 0 3.5-6 8-4-1.2-9.5-2.8-2.6-2.8z"/></symbol>
           <linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c8102e" stop-opacity="0"/><stop offset="1" stop-color="#c8102e" stop-opacity=".28"/></linearGradient>
         </defs>
         <g style="color:var(--ink)">
           <rect width="600" height="500" fill="url(#st)"/>
-          <g fill="currentColor" opacity=".55">
+          <g fill="#6f8fc4" opacity=".75">
             <use href="#star" x="40" y="30" width="22" height="22"/><use href="#star" x="90" y="30" width="22" height="22"/><use href="#star" x="140" y="30" width="22" height="22"/><use href="#star" x="190" y="30" width="22" height="22"/>
             <use href="#star" x="65" y="70" width="22" height="22"/><use href="#star" x="115" y="70" width="22" height="22"/><use href="#star" x="165" y="70" width="22" height="22"/>
             <use href="#star" x="40" y="110" width="22" height="22"/><use href="#star" x="90" y="110" width="22" height="22"/><use href="#star" x="140" y="110" width="22" height="22"/><use href="#star" x="190" y="110" width="22" height="22"/>
@@ -110,6 +128,13 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
       <p>The shale revolution turned the biggest energy importer on earth into the biggest producer. The United States has pumped more crude than any nation since 2018 and became the top exporter of liquefied natural gas in 2023. Europe pays several times more for power. China imports most of its oil by sea, through straits it does not control.</p>
       <p>Cheap, secure energy is the input to everything else: factories, fertilizer, and above all the data centers that run AI.</p>
       <div class="fc"><b>Trend forecast:</b><p>Energy becomes America's quiet weapon. Allies buy U.S. gas, and power-hungry industries move to where the electricity is.</p></div>
+      <details class="more"><summary>More info</summary><div class="mi">
+        <h3>Oil</h3><ul><li>U.S. crude output hit a record of about 13.2 million barrels a day in 2024 (EIA), more than Saudi Arabia or Russia.</li><li>Counting natural gas liquids and biofuels, the U.S. supplies roughly a fifth of the world's liquid fuels.</li><li>In 2019 the U.S. became a net exporter of total energy for the first time since the 1950s (EIA).</li></ul>
+        <h3>Natural gas</h3><ul><li>The U.S. has been the world's largest natural gas producer for more than a decade.</li><li>It became the top LNG exporter in 2023, shipping around 12 billion cubic feet a day in 2024, much of it to Europe and Asia.</li><li>Low-cost gas feeds U.S. power plants, fertilizer and petrochemical plants at prices far below Europe and Japan.</li></ul>
+        <h3>Nuclear and power</h3><ul><li>The U.S. runs the world's largest nuclear fleet, about 94 reactors supplying close to a fifth of its electricity.</li><li>Tech companies are signing long-term deals to restart and extend nuclear plants to power AI data centers.</li></ul>
+        <h3>The rivals</h3><ul><li>Industrial electricity in much of Europe often costs two to three times the U.S. rate.</li><li>China imports roughly 70 percent of its oil, much of it through the Strait of Malacca, a chokepoint patrolled by the U.S. Navy.</li><li>Japan and South Korea import nearly all of their oil and gas.</li></ul>
+        <p class="watch"><b>What to watch:</b> how fast new LNG terminals, pipelines and power lines get permitted. Production is not the bottleneck; building is.</p>
+      </div></details>
     </section>
 
     <section id="ai">
@@ -123,6 +148,13 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
       </div>
       <p>AI is the general purpose technology of the age. The nation that owns it sets the pace for productivity, defense and science for decades.</p>
       <div class="fc"><b>Trend forecast:</b><p>AI-driven productivity shows up first and biggest in U.S. numbers, widening the growth gap with Europe and Japan.</p></div>
+      <details class="more"><summary>More info</summary><div class="mi">
+        <h3>Money</h3><ul><li>U.S. private AI investment was about $109 billion in 2024, versus about $9 billion in China and $4.5 billion in the U.K. (Stanford AI Index 2025).</li><li>The largest U.S. cloud companies are spending hundreds of billions of dollars a year on AI data centers.</li></ul>
+        <h3>Models and chips</h3><ul><li>U.S. institutions produced 40 notable AI models in 2024, China 15, all of Europe 3 (Stanford AI Index 2025).</li><li>American firms design the large majority of AI accelerator chips in use worldwide.</li><li>Since 2022, U.S. export controls have restricted China's access to the most advanced chips and chipmaking tools.</li></ul>
+        <h3>Building the base at home</h3><ul><li>The 2022 CHIPS and Science Act put about $52.7 billion behind U.S. chip manufacturing and research, plus a 25 percent investment tax credit.</li><li>Leading chipmakers are building advanced fabs in Arizona, Texas, Ohio and New York.</li></ul>
+        <h3>The honest caveat</h3><p>China is closing the gap on model quality. Open models such as DeepSeek showed in early 2025 that strong results are possible with less compute. America's lead is in money, chips, cloud and talent, not in a permanent monopoly on ideas.</p>
+        <p class="watch"><b>What to watch:</b> electricity for data centers, export-control enforcement, and whether AI gains show up in U.S. productivity statistics.</p>
+      </div></details>
     </section>
 
     <section id="industry">
@@ -130,6 +162,13 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
       <h2>Industry: the factories are coming home</h2>
       <p>After decades of offshoring, the direction reversed. Spending on new U.S. factory construction roughly tripled between 2021 and 2024, by Census Bureau figures, led by semiconductors, batteries and electrical equipment. Supply chain shocks, tariffs and national security did what economists said could not be done.</p>
       <div class="fc"><b>Trend forecast:</b><p>Reshoring and "friend-shoring" to Mexico and allies keep building. Skilled trades become the hot labor market of the decade.</p></div>
+      <details class="more"><summary>More info</summary><div class="mi">
+        <h3>The numbers</h3><ul><li>Annual spending on new U.S. manufacturing construction went from under $100 billion in 2021 to more than $200 billion in 2024 (Census Bureau).</li><li>Most of that is computer chips, electronics, batteries and electrical equipment.</li></ul>
+        <h3>Why it turned</h3><ul><li>Pandemic supply-chain shocks showed the cost of depending on one distant supplier.</li><li>Federal incentives: the CHIPS Act and clean-energy tax credits.</li><li>Tariffs and national-security rules pushed firms to shift production out of China.</li></ul>
+        <h3>Friend-shoring</h3><ul><li>In 2023 Mexico passed China as America's largest trading partner.</li><li>Supply chains are moving to Mexico, Canada and allied Asian nations, close to the U.S. market.</li></ul>
+        <h3>The constraint</h3><p>People. Deloitte and The Manufacturing Institute estimate up to 1.9 million U.S. manufacturing jobs could go unfilled by 2033 without more skilled workers. Electricians, machinists and technicians are the scarce resource.</p>
+        <p class="watch"><b>What to watch:</b> whether announced plants actually open on schedule, and wages for skilled trades.</p>
+      </div></details>
     </section>
 
     <section id="capital">
@@ -138,6 +177,13 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
       <p>Talk of de-dollarization is loud. The data is quiet. The dollar is on one side of about 88 percent of global currency trades (BIS) and makes up close to 58 percent of reported central bank reserves (IMF). No rival comes close: the euro is a distant second and the yuan sits in low single digits.</p>
       <p>Most of the world's largest companies by market value are American, and U.S. stock markets hold more than half of global equity value. Capital goes where returns and rule of law are. It keeps choosing America.</p>
       <div class="fc"><b>Trend forecast:</b><p>In every crisis, money runs to the dollar. Expect that pattern to hold, whatever the headlines say.</p></div>
+      <details class="more"><summary>More info</summary><div class="mi">
+        <h3>The dollar</h3><ul><li>The dollar is on one side of close to 90 percent of all foreign exchange trades (BIS Triennial Survey).</li><li>It makes up roughly 57 to 58 percent of reported central bank reserves; the euro is about 20 percent and the Chinese yuan about 2 percent (IMF COFER).</li><li>Most global trade invoicing, commodity pricing and dollar borrowing outside the U.S. runs on it.</li></ul>
+        <h3>Markets</h3><ul><li>U.S. companies make up more than half of global stock market value.</li><li>Most of the world's largest companies by market value are American.</li><li>The U.S. Treasury market is the deepest and most liquid bond market on earth.</li></ul>
+        <h3>The economy</h3><p>With about 4 percent of the world's people, the U.S. produces roughly a quarter of world output at market exchange rates (IMF), a share that has held steady for decades while Europe's and Japan's have shrunk.</p>
+        <h3>De-dollarization reality check</h3><p>Central banks are buying gold, and sanctions have pushed some trade into other currencies. But no rival offers open capital markets, rule of law and enough safe assets at scale. The yuan is not freely convertible; the euro has no single government bond market.</p>
+        <p class="watch"><b>What to watch:</b> U.S. deficits and interest costs. The dollar's biggest threat is Washington's own fiscal discipline.</p>
+      </div></details>
     </section>
 
     <section id="people">
@@ -146,6 +192,13 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
       <p>Demography is destiny, and the rivals are shrinking. China's population is falling and its fertility rate is near 1.0. South Korea is under 0.8. Japan, Italy and Germany are aging fast. The U.S. rate, around 1.6, is low but higher than every other great power, and immigration keeps the workforce growing.</p>
       <p>America still draws the world's ambitious: its universities dominate global rankings and immigrants found a large share of its most valuable startups.</p>
       <div class="fc"><b>Trend forecast:</b><p>By mid-century the U.S. has a better ratio of workers to retirees than China. The labor gap becomes a power gap.</p></div>
+      <details class="more"><summary>More info</summary><div class="mi">
+        <h3>Births per woman (latest available)</h3><table class="tb"><thead><tr><th>Country</th><th class="n">Fertility rate</th></tr></thead><tbody><tr><td>United States</td><td class="n">about 1.6</td></tr><tr><td>European Union</td><td class="n">about 1.4</td></tr><tr><td>Japan</td><td class="n">about 1.2</td></tr><tr><td>China</td><td class="n">about 1.0</td></tr><tr><td>South Korea</td><td class="n">under 0.8</td></tr></tbody></table><p class="src">Replacement level is 2.1. Sources: CDC, Eurostat, national statistics offices, UN.</p>
+        <h3>Population direction</h3><ul><li>China's population has fallen every year since 2022. The UN's medium projection has it falling by more than half by 2100.</li><li>The U.S. population is projected to keep growing through the century, mainly from immigration.</li></ul>
+        <h3>Talent magnet</h3><ul><li>Immigrants founded more than half of America's billion-dollar startups (National Foundation for American Policy, 2022).</li><li>U.S. universities hold most of the top places in the major global rankings and draw more international students than any other country.</li></ul>
+        <h3>Why it matters</h3><p>A shrinking, aging workforce means fewer workers paying for more retirees, slower growth and smaller armies. America faces the same pressure, but later and milder than any rival.</p>
+        <p class="watch"><b>What to watch:</b> immigration policy. It is the single biggest lever on U.S. population growth.</p>
+      </div></details>
     </section>
 
     <section id="geography">
@@ -153,6 +206,13 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
       <h2>Geography: the unbeatable map</h2>
       <p>Two oceans for moats. Friendly neighbors on both borders. The largest network of navigable rivers in the world through the most productive farmland on earth. America feeds itself and exports food, fuel and arms. Few powers in history have held a position this secure.</p>
       <div class="fc"><b>Trend forecast:</b><p>As globalization frays and sea lanes grow risky, self-sufficiency becomes the ultimate advantage. America has it.</p></div>
+      <details class="more"><summary>More info</summary><div class="mi">
+        <h3>Rivers and land</h3><ul><li>About 25,000 miles of commercially navigable inland waterways (U.S. Army Corps of Engineers), with the Mississippi system reaching deep into the farm belt.</li><li>Among the largest stocks of high-quality arable land on earth.</li><li>Farm exports of roughly $175 billion in 2024 (USDA).</li></ul>
+        <h3>Water</h3><p>The Great Lakes hold about a fifth of the world's fresh surface water.</p>
+        <h3>Security</h3><ul><li>Two oceans separate the U.S. from every other great power.</li><li>Its only land neighbors, Canada and Mexico, are partners tied in by the USMCA trade agreement.</li><li>The U.S. has the world's largest navy, able to keep sea lanes open for itself and its allies.</li></ul>
+        <h3>Compared with rivals</h3><p>China borders 14 countries and depends on sea lanes it does not control. Europe imports most of its energy. Much of Russia's coastline is frozen for part of the year. No other power combines food, fuel, water and safe borders like this.</p>
+        <p class="watch"><b>What to watch:</b> drought on the Colorado River and Mississippi, and the health of the USMCA relationship.</p>
+      </div></details>
     </section>
 
     <section id="risks">
@@ -166,6 +226,13 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
         <li><strong>Overreach.</strong> Wars of choice and trade fights with allies can waste the advantage.</li>
       </ul>
       <div class="fc"><b>Trend forecast:</b><p>The only power that can end America's rise is America. Watch Washington's handling of debt and energy permits as the leading indicators.</p></div>
+      <details class="more"><summary>More info</summary><div class="mi">
+        <h3>Debt</h3><ul><li>Federal debt passed $36 trillion in 2025.</li><li>In fiscal 2024, net interest on the debt was larger than the defense budget (CBO).</li><li>The CBO projects debt held by the public rising from about 100 percent of GDP to near 120 percent within a decade.</li></ul>
+        <h3>Trust and division</h3><p>Only around one in five Americans say they trust the federal government to do what is right most of the time (Pew Research). Low trust makes long-term projects like grid building and debt reform harder to pass and keep.</p>
+        <h3>The grid</h3><ul><li>More than 2,000 gigawatts of new power projects sit waiting in grid connection queues, often for five years or more (Lawrence Berkeley National Laboratory).</li><li>Data centers used about 4 percent of U.S. electricity in 2023 and could reach 7 to 12 percent by 2028 (LBNL).</li></ul>
+        <h3>Overreach and other drags</h3><ul><li>Trade fights with allies push partners toward hedging with China.</li><li>Open-ended military commitments drain money and attention.</li><li>High housing costs and slipping school test scores weaken the talent pipeline over time.</li></ul>
+        <p class="watch"><b>What to watch:</b> interest costs as a share of the federal budget, and time to approve a new transmission line.</p>
+      </div></details>
     </section>
   </article>
 </main>
@@ -179,8 +246,12 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
 </div>
 
 <footer class="wrap">
-  <p>The Ascendancy Report &middot; v1.0 &middot; December 2026. Opinion and forecast, not investment advice.</p>
-  <p>Sources named in text: U.S. Energy Information Administration, Stanford HAI AI Index 2025, U.S. Census Bureau construction spending, Bank for International Settlements Triennial Survey, IMF COFER, UN World Population Prospects, Congressional Budget Office. Figures are rounded and reflect the latest published data at time of writing.</p>
+  <p>The Ascendancy Report &middot; v1.1 &middot; December 2026. Opinion and forecast, not investment advice.</p>
+  <p>Sources named in text: U.S. Energy Information Administration, Stanford HAI AI Index 2025, U.S. Census Bureau construction spending, Bank for International Settlements Triennial Survey, IMF COFER, UN World Population Prospects, Congressional Budget Office, USDA, U.S. Army Corps of Engineers, CDC, Eurostat, Pew Research Center, Lawrence Berkeley National Laboratory, National Foundation for American Policy, Deloitte and The Manufacturing Institute. Figures are rounded and reflect the latest published data at time of writing.</p>
 </footer>
+<script>{const b=document.getElementById('xall'),ds=[...document.querySelectorAll('details.more')];
+const sync=()=>{b.textContent=ds.every(d=>d.open)?'Close all':'Open all'};
+b.addEventListener('click',()=>{const o=!ds.every(d=>d.open);ds.forEach(d=>d.open=o);sync()});
+ds.forEach(d=>d.addEventListener('toggle',sync));}</script>
 </body>
 </html>
