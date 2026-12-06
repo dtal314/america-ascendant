@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Why the United States is in ascendancy: energy, AI, capital, industry, demographics and geography.">
+<title>America Ascendant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: blunt trend-forecast newsletter. Short sentences, a call at the end of every section.
+   IDEA: a printed trend report, front page plus numbered trend dispatches.
+   PICTURE: a rising red trend line climbing across a field of stars and stripes, drawn in SVG.
+   COLOUR and TYPE: white paper, black ink, one hard red; Oswald condensed headlines, Source Serif body.
+   LAYOUT: masthead rule, full-width front page, single reading column of trends, forecast boxes, risks, bottom line. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#111,#f1f1f1);--mute:light-dark(#555,#a9a9a9);--rule:light-dark(#111,#e9e9e9);--red:light-dark(#c8102e,#ff3b4f);--box:light-dark(#f3f3f3,#1b1b1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,.mast,.kick,.fc b,nav a{font-family:Oswald,"Arial Narrow",Impact,sans-serif;text-transform:uppercase}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px;border-bottom:6px solid var(--rule);padding:22px 0 10px}
+.mast strong{font-size:clamp(26px,5vw,44px);font-weight:700;line-height:1}
+.mast strong span{color:var(--red)}
+.mast small{font-size:14px;color:var(--mute);letter-spacing:.02em}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;border-bottom:1px solid var(--rule);padding:8px 0}
+nav a{text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:var(--red)}
+.front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(24px,4vw,48px) 0;border-bottom:1px solid var(--rule)}
+.kick{color:var(--red);font-weight:700;font-size:16px;margin:0 0 8px}
+h1{font-size:clamp(44px,7.5vw,92px);line-height:.98;margin:0 0 18px;font-weight:700;text-wrap:balance}
+.deck{font-size:20px;line-height:1.45;margin:0 0 14px}
+.by{font-size:14px;color:var(--mute);margin:0}
+.fig{position:relative;aspect-ratio:6/5;width:100%}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.body{max-width:720px;margin:0 auto;padding:clamp(24px,4vw,48px) 0}
+.body>p:first-child::first-letter{float:left;font:700 64px/.85 Oswald,Impact,sans-serif;margin:6px 10px 0 0;color:var(--red)}
+section{border-top:4px solid var(--rule);padding-top:18px;margin-top:44px}
+h2{font-size:clamp(30px,4.4vw,44px);line-height:1.05;margin:4px 0 14px;font-weight:700;text-wrap:balance}
+.fc{background:var(--box);border-left:6px solid var(--red);padding:14px 18px;margin:20px 0 0}
+.fc b{color:var(--red);font-size:17px;margin-right:6px}
+.fc p{margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:18px 0}
+.stats div{padding:12px 12px 12px 0}
+.stats strong{display:block;font:700 clamp(30px,4vw,40px)/1 Oswald,Impact,sans-serif;color:var(--red);white-space:nowrap}
+.stats span{font-size:14px;color:var(--mute);line-height:1.35;display:block;margin-top:6px}
+ul.risk{padding-left:1.1em}ul.risk li{margin-bottom:10px}
+.bottom{background:var(--ink);color:var(--bg);padding:clamp(28px,4vw,56px) 0;margin-top:56px}
+.bottom h2{color:var(--bg)}
+.bottom p{max-width:720px;font-size:19px}
+footer{padding:22px 0 40px;font-size:13px;color:var(--mute)}
+footer p{margin:4px 0;max-width:880px}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.draw{animation:none!important;stroke-dashoffset:0!important}}
+.draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:rise 2.2s ease-out .3s forwards}
+@keyframes rise{to{stroke-dashoffset:0}}
+@media(max-width:760px){.front{grid-template-columns:minmax(0,1fr)}.deck{font-size:18px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="mast"><strong>The Ascendancy <span>Report</span></strong><small>Trend forecast &middot; December 2026 &middot; v1.0</small></div>
+  <nav aria-label="Sections">
+    <a href="#energy">Energy</a><a href="#ai">AI</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">Bottom line</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="front">
+    <div>
+      <p class="kick">Top trend</p>
+      <h1>America Ascendant</h1>
+      <p class="deck">The decline story was wrong. On energy, intelligence, capital, people and geography, the United States is pulling away from every rival. The question is no longer whether America leads. It is how far ahead it gets.</p>
+      <p class="by">The Ascendancy Report &middot; Opinion and forecast</p>
+    </div>
+    <div class="fig" aria-hidden="true">
+      <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <pattern id="st" width="600" height="56" patternUnits="userSpaceOnUse"><rect width="600" height="28" fill="currentColor" opacity=".06"/></pattern>
+          <symbol id="star" viewBox="-10 -10 20 20"><path d="M0-9 2.6-2.8 9.5-2.8 4-1.2 6 8 0 3.5-6 8-4-1.2-9.5-2.8-2.6-2.8z"/></symbol>
+          <linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c8102e" stop-opacity="0"/><stop offset="1" stop-color="#c8102e" stop-opacity=".28"/></linearGradient>
+        </defs>
+        <g style="color:var(--ink)">
+          <rect width="600" height="500" fill="url(#st)"/>
+          <g fill="currentColor" opacity=".55">
+            <use href="#star" x="40" y="30" width="22" height="22"/><use href="#star" x="90" y="30" width="22" height="22"/><use href="#star" x="140" y="30" width="22" height="22"/><use href="#star" x="190" y="30" width="22" height="22"/>
+            <use href="#star" x="65" y="70" width="22" height="22"/><use href="#star" x="115" y="70" width="22" height="22"/><use href="#star" x="165" y="70" width="22" height="22"/>
+            <use href="#star" x="40" y="110" width="22" height="22"/><use href="#star" x="90" y="110" width="22" height="22"/><use href="#star" x="140" y="110" width="22" height="22"/><use href="#star" x="190" y="110" width="22" height="22"/>
+          </g>
+          <line x1="30" y1="460" x2="580" y2="460" stroke="currentColor" stroke-width="3"/>
+          <g fill="currentColor" font-family="Oswald,Impact,sans-serif" font-size="18" opacity=".7"><text x="30" y="488">1990</text><text x="270" y="488">2010</text><text x="530" y="488">2030</text></g>
+        </g>
+        <path d="M30 420 L110 400 L170 410 L240 360 L300 375 L360 300 L420 285 L470 210 L520 160 L575 70 L575 460 L30 460Z" fill="url(#g)"/>
+        <path class="draw" d="M30 420 L110 400 L170 410 L240 360 L300 375 L360 300 L420 285 L470 210 L520 160 L575 70" fill="none" stroke="#c8102e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M548 66 L582 58 L574 92" fill="none" stroke="#c8102e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+
+  <article class="body">
+    <p>For twenty years the forecast was decline. China would overtake. The dollar would fade. Europe would set the rules. America would split apart and drift. It did not happen. Instead the United States enters 2027 holding the commanding position in the five things that decide which nations rise this century: energy, artificial intelligence, capital, people, and land.</p>
+    <p>This is not cheerleading. It is a read of the trend lines. Rivals are aging, short on energy, or locked out of the technology that matters most. America has all three in surplus.</p>
+
+    <section id="energy">
+      <p class="kick">Trend</p>
+      <h2>Energy: the world's largest producer</h2>
+      <p>The shale revolution turned the biggest energy importer on earth into the biggest producer. The United States has pumped more crude than any nation since 2018 and became the top exporter of liquefied natural gas in 2023. Europe pays several times more for power. China imports most of its oil by sea, through straits it does not control.</p>
+      <p>Cheap, secure energy is the input to everything else: factories, fertilizer, and above all the data centers that run AI.</p>
+      <div class="fc"><b>Trend forecast:</b><p>Energy becomes America's quiet weapon. Allies buy U.S. gas, and power-hungry industries move to where the electricity is.</p></div>
+    </section>
+
+    <section id="ai">
+      <p class="kick">Trend</p>
+      <h2>AI: the race is not close</h2>
+      <p>The frontier AI labs are American. The advanced chips are American designed. The cloud that trains and serves the models is overwhelmingly American owned. Stanford's AI Index put U.S. private AI investment in 2024 at more than ten times China's.</p>
+      <div class="stats">
+        <div><strong>$109B</strong><span>U.S. private AI investment, 2024 (Stanford AI Index 2025)</span></div>
+        <div><strong>~12x</strong><span>U.S. over China in that same measure</span></div>
+        <div><strong>40</strong><span>notable AI models from U.S. institutions in 2024, vs. 15 from China</span></div>
+      </div>
+      <p>AI is the general purpose technology of the age. The nation that owns it sets the pace for productivity, defense and science for decades.</p>
+      <div class="fc"><b>Trend forecast:</b><p>AI-driven productivity shows up first and biggest in U.S. numbers, widening the growth gap with Europe and Japan.</p></div>
+    </section>
+
+    <section id="industry">
+      <p class="kick">Trend</p>
+      <h2>Industry: the factories are coming home</h2>
+      <p>After decades of offshoring, the direction reversed. Spending on new U.S. factory construction roughly tripled between 2021 and 2024, by Census Bureau figures, led by semiconductors, batteries and electrical equipment. Supply chain shocks, tariffs and national security did what economists said could not be done.</p>
+      <div class="fc"><b>Trend forecast:</b><p>Reshoring and "friend-shoring" to Mexico and allies keep building. Skilled trades become the hot labor market of the decade.</p></div>
+    </section>
+
+    <section id="capital">
+      <p class="kick">Trend</p>
+      <h2>Capital: the dollar still rules</h2>
+      <p>Talk of de-dollarization is loud. The data is quiet. The dollar is on one side of about 88 percent of global currency trades (BIS) and makes up close to 58 percent of reported central bank reserves (IMF). No rival comes close: the euro is a distant second and the yuan sits in low single digits.</p>
+      <p>Most of the world's largest companies by market value are American, and U.S. stock markets hold more than half of global equity value. Capital goes where returns and rule of law are. It keeps choosing America.</p>
+      <div class="fc"><b>Trend forecast:</b><p>In every crisis, money runs to the dollar. Expect that pattern to hold, whatever the headlines say.</p></div>
+    </section>
+
+    <section id="people">
+      <p class="kick">Trend</p>
+      <h2>People: the best demographics of any major power</h2>
+      <p>Demography is destiny, and the rivals are shrinking. China's population is falling and its fertility rate is near 1.0. South Korea is under 0.8. Japan, Italy and Germany are aging fast. The U.S. rate, around 1.6, is low but higher than every other great power, and immigration keeps the workforce growing.</p>
+      <p>America still draws the world's ambitious: its universities dominate global rankings and immigrants found a large share of its most valuable startups.</p>
+      <div class="fc"><b>Trend forecast:</b><p>By mid-century the U.S. has a better ratio of workers to retirees than China. The labor gap becomes a power gap.</p></div>
+    </section>
+
+    <section id="geography">
+      <p class="kick">Trend</p>
+      <h2>Geography: the unbeatable map</h2>
+      <p>Two oceans for moats. Friendly neighbors on both borders. The largest network of navigable rivers in the world through the most productive farmland on earth. America feeds itself and exports food, fuel and arms. Few powers in history have held a position this secure.</p>
+      <div class="fc"><b>Trend forecast:</b><p>As globalization frays and sea lanes grow risky, self-sufficiency becomes the ultimate advantage. America has it.</p></div>
+    </section>
+
+    <section id="risks">
+      <p class="kick">Counter-trend</p>
+      <h2>What could stop it</h2>
+      <p>Ascendancy is not guaranteed. The threats are mostly self-inflicted:</p>
+      <ul class="risk">
+        <li><strong>Debt.</strong> Federal debt is above $36 trillion, and in 2024 interest payments passed defense spending. Left unchecked, this crowds out everything else.</li>
+        <li><strong>Division.</strong> Political polarization erodes trust in institutions and makes long-term policy hard to hold.</li>
+        <li><strong>Power grid.</strong> AI and factories need electricity faster than permits allow new lines and plants. Building speed is now a strategic issue.</li>
+        <li><strong>Overreach.</strong> Wars of choice and trade fights with allies can waste the advantage.</li>
+      </ul>
+      <div class="fc"><b>Trend forecast:</b><p>The only power that can end America's rise is America. Watch Washington's handling of debt and energy permits as the leading indicators.</p></div>
+    </section>
+  </article>
+</main>
+
+<div class="bottom" id="bottom-line">
+  <div class="wrap">
+    <p class="kick">Bottom line</p>
+    <h2>Bet on the trend, not the noise</h2>
+    <p>Energy independence, AI leadership, the world's reserve currency, a growing workforce and an unmatched map. No other nation holds more than one or two of these. America holds all five. The decline story sold well. The trend says ascendancy.</p>
+  </div>
+</div>
+
+<footer class="wrap">
+  <p>The Ascendancy Report &middot; v1.0 &middot; December 2026. Opinion and forecast, not investment advice.</p>
+  <p>Sources named in text: U.S. Energy Information Administration, Stanford HAI AI Index 2025, U.S. Census Bureau construction spending, Bank for International Settlements Triennial Survey, IMF COFER, UN World Population Prospects, Congressional Budget Office. Figures are rounded and reflect the latest published data at time of writing.</p>
+</footer>
+</body>
+</html>
