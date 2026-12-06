@@ -8,80 +8,87 @@
 <title>America Ascendant</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
 <style>
-/* VOICE: blunt trend-forecast newsletter. Short sentences, a call at the end of every section.
-   IDEA: a printed trend report, front page plus numbered trend dispatches.
-   PICTURE: a rising red trend line climbing across a field of stars and stripes, drawn in SVG.
-   COLOUR and TYPE: white paper, black ink, one hard red; Oswald condensed headlines, Source Serif body.
-   LAYOUT: masthead rule, full-width front page, single reading column of trends, forecast boxes, risks, bottom line. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#111,#f1f1f1);--mute:light-dark(#555,#a9a9a9);--rule:light-dark(#111,#e9e9e9);--red:light-dark(#c8102e,#ff3b4f);--box:light-dark(#eef3fa,#172033);--sky:light-dark(#cfdcf0,#2a3a5c);--pink:light-dark(#fbe9ec,#2d1a20);--blue:light-dark(#2c4a7a,#a9c1e8);--navy:light-dark(#22375c,#141d31)}
+/* VOICE: a calm, confident essay. Evidence first, plain sentences, honest about risks.
+   IDEA: a Charrette design-studio report: graphite ink on drafting paper, a gold mark, italic serif for voice.
+   PICTURE: a gold line climbing across faint pastel stripes and soft blue stars, America implied, not printed as a flag.
+   COLOUR and TYPE: paper #f6f4ef, graphite #23231f, gold #b08a3e; pastel red #f3d9dc and blue #d9e3f2 as soft fields; Instrument Sans + Newsreader italic.
+   LAYOUT: masthead with mark, full-width opening, one reading column, pull quotes, open-able detail panels, deep blue close. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f6f4ef,#1a1a17);--ink:light-dark(#23231f,#ecebe6);--mute:light-dark(#6b6a63,#a7a59c);
+--line:light-dark(#d9d6cc,#3a3934);--gold:light-dark(#b08a3e,#d7b26a);
+--pink:light-dark(#f6e3e5,#2e2024);--sky:light-dark(#e3eaf5,#1e2738);--blue:light-dark(#34507f,#a9c0e6);--red:light-dark(#b2413f,#f0a0a3);
+--navy:light-dark(#26385a,#141c2d);--card:light-dark(#ffffff,#22221e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
-h1,h2,h3,.mast,.kick,.fc b,nav a{font-family:Oswald,"Arial Narrow",Impact,sans-serif;text-transform:uppercase}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
-.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px;border-bottom:6px solid var(--rule);padding:22px 0 10px}
-.mast strong{font-size:clamp(26px,5vw,44px);font-weight:700;line-height:1}
-.mast strong span{color:var(--red)}
-.mast small{font-size:14px;color:var(--mute);letter-spacing:.02em}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;border-bottom:1px solid var(--rule);padding:8px 0}
-nav a{text-decoration:none;font-size:15px;font-weight:500;padding:6px 0}
-nav a:hover,nav a:focus-visible{color:var(--red)}
-.front{background:linear-gradient(100deg,transparent 40%,var(--box));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(24px,4vw,48px) 0;border-bottom:1px solid var(--rule)}
-.kick{color:var(--red);font-weight:700;font-size:16px;margin:0 0 8px}
-h1{font-size:clamp(44px,7.5vw,92px);line-height:.98;margin:0 0 18px;font-weight:700;text-wrap:balance}
-.deck{font-size:20px;line-height:1.45;margin:0 0 14px}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:20px 0 14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;font-weight:600;font-size:22px;letter-spacing:-.01em}
+.mark{width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--gold);display:grid;place-items:center;font:italic 500 22px/1 Newsreader,Georgia,serif}
+.mast small{font-size:14px;color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:2px 20px;padding:8px 0}
+nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--mute);padding:8px 0}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+.flag{height:6px;background:linear-gradient(90deg,var(--pink) 0 50%,var(--sky) 50%)}
+.front{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center;padding:clamp(28px,5vw,64px) 0;border-bottom:1px solid var(--line)}
+.kick{color:var(--gold);font-weight:600;font-size:15px;margin:0 0 10px}
+h1{font:400 clamp(46px,7vw,84px)/1 Newsreader,Georgia,serif;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+h1 em{font-style:italic}
+.deck{font-size:20px;line-height:1.5;margin:0 0 14px;color:var(--ink)}
 .by{font-size:14px;color:var(--mute);margin:0}
-.fig{position:relative;aspect-ratio:6/5;width:100%}
+.fig{position:relative;aspect-ratio:6/5;width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
-.body{max-width:720px;margin:0 auto;padding:clamp(24px,4vw,48px) 0}
-.body>p:first-child::first-letter{float:left;font:700 64px/.85 Oswald,Impact,sans-serif;margin:6px 10px 0 0;color:var(--red)}
-section{border-top:4px solid var(--rule);padding-top:18px;margin-top:44px}
-h2{font-size:clamp(30px,4.4vw,44px);line-height:1.05;margin:4px 0 14px;font-weight:700;text-wrap:balance}
-.fc{background:var(--box);border-left:6px solid var(--red);padding:14px 18px;margin:20px 0 0}
-.fc b{color:var(--red);font-size:17px;margin-right:6px}
+.body{max-width:720px;margin:0 auto;padding:clamp(28px,4vw,56px) 0}
+.body>p:first-child{font:italic 400 23px/1.5 Newsreader,Georgia,serif}
+section{border-top:1px solid var(--line);padding-top:26px;margin-top:52px}
+h2{font:400 clamp(32px,4.4vw,44px)/1.08 Newsreader,Georgia,serif;letter-spacing:-.015em;margin:0 0 16px;text-wrap:balance}
+h3.sub{font-weight:600;font-size:21px;margin:28px 0 8px}
+.fc{background:var(--sky);border-radius:12px;padding:16px 20px;margin:22px 0 0}
+.fc b{display:block;color:var(--blue);font-size:14px;font-weight:600;margin-bottom:4px}
 .fc p{margin:0}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:18px 0}
-.stats div{padding:12px 12px 12px 0}
-.stats strong{display:block;font:700 clamp(30px,4vw,40px)/1 Oswald,Impact,sans-serif;color:var(--red);white-space:nowrap}
-.stats span{font-size:14px;color:var(--mute);line-height:1.35;display:block;margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:22px 0}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stats strong{display:block;font:400 clamp(32px,4vw,42px)/1 Newsreader,Georgia,serif;color:var(--ink);white-space:nowrap}
+.stats span{font-size:14px;color:var(--mute);line-height:1.4;display:block;margin-top:8px}
+blockquote{margin:26px 0;padding:22px 24px;background:var(--pink);border-radius:12px}
+blockquote p{font:italic 400 clamp(22px,3vw,28px)/1.3 Newsreader,Georgia,serif;margin:0 0 10px}
+blockquote cite{font-style:normal;font-size:14px;color:var(--mute)}
 ul.risk{padding-left:1.1em}ul.risk li{margin-bottom:10px}
-.bottom{background:var(--navy);color:#fff;padding:clamp(28px,4vw,56px) 0;margin-top:56px}
-.bottom h2{color:#fff}.bottom .kick{color:#f4b6bf}
-.bottom p{max-width:720px;font-size:19px}
-footer{padding:22px 0 40px;font-size:13px;color:var(--mute)}
-footer p{margin:4px 0;max-width:880px}
-details.more{margin-top:16px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
-details.more summary{cursor:pointer;list-style:none;font:700 17px/1 Oswald,Impact,sans-serif;text-transform:uppercase;min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--blue)}
+details.more{margin-top:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+details.more summary{cursor:pointer;list-style:none;font-weight:600;font-size:16px;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--blue)}
 details.more summary::-webkit-details-marker{display:none}
-details.more summary::after{content:"+";font-size:28px;color:var(--red);line-height:1}
+details.more summary::after{content:"+";font-size:26px;font-weight:400;color:var(--gold);line-height:1}
 details.more[open] summary::after{content:"\2212"}
-details.more summary:hover,details.more summary:focus-visible{color:var(--red)}
-details.more summary:focus-visible{outline:2px solid var(--red);outline-offset:2px}
-.mi{padding:0 0 18px}
-.mi h3{font-size:20px;line-height:1.15;margin:20px 0 6px;font-weight:700;color:var(--blue)}
+details.more summary:hover{color:var(--ink)}
+details.more summary:focus-visible,.xall:focus-visible,nav a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.mi{padding:0 0 20px}
+.mi h3{font-size:18px;line-height:1.25;margin:22px 0 6px;font-weight:600;color:var(--blue)}
 .mi ul{padding-left:1.1em;margin:0}.mi li{margin-bottom:8px}.mi p{margin:0 0 8px}
-.watch{background:var(--pink);padding:12px 14px;margin-top:18px!important}.watch b{color:var(--red)}
-.tb{border-collapse:collapse;width:100%;max-width:420px;font-size:16px}.tb th,.tb td{text-align:left;padding:7px 0;border-bottom:1px solid var(--sky)}.tb .n{text-align:right;white-space:nowrap}
-.tb tbody tr:first-child td{font-weight:600}
+.watch{background:var(--pink);border-radius:10px;padding:12px 16px;margin-top:20px!important}.watch b{color:var(--red);font-weight:600}
+.tb{border-collapse:collapse;width:100%;max-width:440px;font-size:16px}.tb th,.tb td{text-align:left;padding:8px 0;border-bottom:1px solid var(--line)}.tb th{font-weight:600;font-size:14px;color:var(--mute)}.tb .n{text-align:right;white-space:nowrap}.tb tbody tr:first-child td{font-weight:600}
 .src{font-size:14px;color:var(--mute);margin-top:8px!important}
-.xall{font:500 15px Oswald,Impact,sans-serif;text-transform:uppercase;background:none;border:1px solid var(--rule);color:inherit;padding:6px 12px;min-height:36px;cursor:pointer;margin-left:auto}
-.xall:hover,.xall:focus-visible{border-color:var(--red);color:var(--red)}
-.flag{height:9px;background:linear-gradient(var(--pink) 0 33%,transparent 33% 66%,var(--sky) 66%)}
+.xall{font:500 14px "Instrument Sans",sans-serif;background:var(--card);border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:8px 16px;min-height:38px;cursor:pointer;margin-left:auto}
+.xall:hover{border-color:var(--gold)}
+.bottom{background:var(--navy);color:#f4f2ec;padding:clamp(32px,5vw,64px) 0;margin-top:64px}
+.bottom h2{color:#fff}.bottom .kick{color:#e3c27f}
+.bottom p{max-width:720px;font-size:19px}
+footer{padding:24px 0 44px;font-size:13px;color:var(--mute)}
+footer p{margin:4px 0;max-width:900px}
 html{scroll-padding-top:16px;scroll-behavior:smooth}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.draw{animation:none!important;stroke-dashoffset:0!important}}
 .draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:rise 2.2s ease-out .3s forwards}
 @keyframes rise{to{stroke-dashoffset:0}}
-@media(max-width:760px){.front{grid-template-columns:minmax(0,1fr)}.deck{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.draw{animation:none;stroke-dashoffset:0}}
+@media(max-width:760px){.front{grid-template-columns:minmax(0,1fr)}.deck{font-size:18px}.body>p:first-child{font-size:20px}}
 </style>
 </head>
 <body>
 <header class="wrap">
-  <div class="mast"><strong>The Ascendancy <span>Report</span></strong><small>Trend forecast &middot; December 2026 &middot; v1.1</small></div>
+  <div class="mast"><div class="brand"><span class="mark" aria-hidden="true">A</span>America Ascendant</div><small>An essay &middot; December 2026 &middot; v2.0</small></div>
   <nav aria-label="Sections">
-    <a href="#energy">Energy</a><a href="#ai">AI</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">Bottom line</a><button class="xall" type="button" id="xall">Open all</button>
+    <a href="#energy">Energy</a><a href="#ai">AI</a><a href="#industry">Industry</a><a href="#capital">Capital</a><a href="#people">People</a><a href="#geography">Geography</a><a href="#risks">Risks</a><a href="#bottom-line">In short</a><button class="xall" type="button" id="xall">Open all</button>
   </nav>
 </header>
 <div class="flag" aria-hidden="true"></div>
@@ -89,45 +96,45 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
 <main class="wrap">
   <div class="front">
     <div>
-      <p class="kick">Top trend</p>
-      <h1>America Ascendant</h1>
+      <p class="kick">An essay on American strength</p>
+      <h1>America <em>Ascendant</em></h1>
       <p class="deck">The decline story was wrong. On energy, intelligence, capital, people and geography, the United States is pulling away from every rival. The question is no longer whether America leads. It is how far ahead it gets.</p>
-      <p class="by">The Ascendancy Report &middot; Opinion and forecast</p>
+      <p class="by">Opinion &middot; December 2026</p>
     </div>
     <div class="fig" aria-hidden="true">
       <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid meet">
         <defs>
-          <pattern id="st" width="600" height="56" patternUnits="userSpaceOnUse"><rect width="600" height="28" fill="#e8a0aa" opacity=".18"/></pattern>
+          <pattern id="st" width="600" height="56" patternUnits="userSpaceOnUse"><rect width="600" height="28" fill="#e9b7bd" opacity=".22"/></pattern>
           <symbol id="star" viewBox="-10 -10 20 20"><path d="M0-9 2.6-2.8 9.5-2.8 4-1.2 6 8 0 3.5-6 8-4-1.2-9.5-2.8-2.6-2.8z"/></symbol>
-          <linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#c8102e" stop-opacity="0"/><stop offset="1" stop-color="#c8102e" stop-opacity=".28"/></linearGradient>
+          <linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#b08a3e" stop-opacity="0"/><stop offset="1" stop-color="#b08a3e" stop-opacity=".28"/></linearGradient>
         </defs>
         <g style="color:var(--ink)">
           <rect width="600" height="500" fill="url(#st)"/>
-          <g fill="#6f8fc4" opacity=".75">
+          <g fill="#8aa5d2" opacity=".8">
             <use href="#star" x="40" y="30" width="22" height="22"/><use href="#star" x="90" y="30" width="22" height="22"/><use href="#star" x="140" y="30" width="22" height="22"/><use href="#star" x="190" y="30" width="22" height="22"/>
             <use href="#star" x="65" y="70" width="22" height="22"/><use href="#star" x="115" y="70" width="22" height="22"/><use href="#star" x="165" y="70" width="22" height="22"/>
             <use href="#star" x="40" y="110" width="22" height="22"/><use href="#star" x="90" y="110" width="22" height="22"/><use href="#star" x="140" y="110" width="22" height="22"/><use href="#star" x="190" y="110" width="22" height="22"/>
           </g>
           <line x1="30" y1="460" x2="580" y2="460" stroke="currentColor" stroke-width="3"/>
-          <g fill="currentColor" font-family="Oswald,Impact,sans-serif" font-size="18" opacity=".7"><text x="30" y="488">1990</text><text x="270" y="488">2010</text><text x="530" y="488">2030</text></g>
+          <g fill="currentColor" font-family="Instrument Sans,sans-serif" font-size="16" opacity=".7"><text x="30" y="488">1990</text><text x="270" y="488">2010</text><text x="530" y="488">2030</text></g>
         </g>
         <path d="M30 420 L110 400 L170 410 L240 360 L300 375 L360 300 L420 285 L470 210 L520 160 L575 70 L575 460 L30 460Z" fill="url(#g)"/>
-        <path class="draw" d="M30 420 L110 400 L170 410 L240 360 L300 375 L360 300 L420 285 L470 210 L520 160 L575 70" fill="none" stroke="#c8102e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
-        <path d="M548 66 L582 58 L574 92" fill="none" stroke="#c8102e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+        <path class="draw" d="M30 420 L110 400 L170 410 L240 360 L300 375 L360 300 L420 285 L470 210 L520 160 L575 70" fill="none" stroke="#b08a3e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+        <path d="M548 66 L582 58 L574 92" fill="none" stroke="#b08a3e" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
       </svg>
     </div>
   </div>
 
   <article class="body">
     <p>For twenty years the forecast was decline. China would overtake. The dollar would fade. Europe would set the rules. America would split apart and drift. It did not happen. Instead the United States enters 2027 holding the commanding position in the five things that decide which nations rise this century: energy, artificial intelligence, capital, people, and land.</p>
-    <p>This is not cheerleading. It is a read of the trend lines. Rivals are aging, short on energy, or locked out of the technology that matters most. America has all three in surplus.</p>
+    <p>This is not cheerleading. It is a read of the data. Rivals are aging, short on energy, or locked out of the technology that matters most. America has all three in surplus.</p>
 
     <section id="energy">
-      <p class="kick">Trend</p>
+      <p class="kick">Energy</p>
       <h2>Energy: the world's largest producer</h2>
       <p>The shale revolution turned the biggest energy importer on earth into the biggest producer. The United States has pumped more crude than any nation since 2018 and became the top exporter of liquefied natural gas in 2023. Europe pays several times more for power. China imports most of its oil by sea, through straits it does not control.</p>
       <p>Cheap, secure energy is the input to everything else: factories, fertilizer, and above all the data centers that run AI.</p>
-      <div class="fc"><b>Trend forecast:</b><p>Energy becomes America's quiet weapon. Allies buy U.S. gas, and power-hungry industries move to where the electricity is.</p></div>
+      <div class="fc"><b>Outlook</b><p>Energy becomes America's quiet weapon. Allies buy U.S. gas, and power-hungry industries move to where the electricity is.</p></div>
       <details class="more"><summary>More info</summary><div class="mi">
         <h3>Oil</h3><ul><li>U.S. crude output hit a record of about 13.2 million barrels a day in 2024 (EIA), more than Saudi Arabia or Russia.</li><li>Counting natural gas liquids and biofuels, the U.S. supplies roughly a fifth of the world's liquid fuels.</li><li>In 2019 the U.S. became a net exporter of total energy for the first time since the 1950s (EIA).</li></ul>
         <h3>Natural gas</h3><ul><li>The U.S. has been the world's largest natural gas producer for more than a decade.</li><li>It became the top LNG exporter in 2023, shipping around 12 billion cubic feet a day in 2024, much of it to Europe and Asia.</li><li>Low-cost gas feeds U.S. power plants, fertilizer and petrochemical plants at prices far below Europe and Japan.</li></ul>
@@ -138,7 +145,7 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
     </section>
 
     <section id="ai">
-      <p class="kick">Trend</p>
+      <p class="kick">Intelligence</p>
       <h2>AI: the race is not close</h2>
       <p>The frontier AI labs are American. The advanced chips are American designed. The cloud that trains and serves the models is overwhelmingly American owned. Stanford's AI Index put U.S. private AI investment in 2024 at more than ten times China's.</p>
       <div class="stats">
@@ -147,8 +154,21 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
         <div><strong>40</strong><span>notable AI models from U.S. institutions in 2024, vs. 15 from China</span></div>
       </div>
       <p>AI is the general purpose technology of the age. The nation that owns it sets the pace for productivity, defense and science for decades.</p>
-      <div class="fc"><b>Trend forecast:</b><p>AI-driven productivity shows up first and biggest in U.S. numbers, widening the growth gap with Europe and Japan.</p></div>
+      <h3 class="sub">Mythos: a model too capable to release</h3>
+      <p>On April 7, 2026, Anthropic announced Claude Mythos Preview, a frontier model it chose not to release to the public. The reason: it finds software vulnerabilities better than all but the most skilled human experts. In testing it turned up thousands of serious flaws, including some in every major operating system and web browser, among them a bug in OpenBSD that had gone unnoticed for 27 years.</p>
+      <p>Instead of selling it, Anthropic handed it to defenders first. Through Project Glasswing, Apple, Google, Microsoft, Amazon Web Services, NVIDIA, CrowdStrike, JPMorganChase, the Linux Foundation and others got early access to find and fix holes before anyone else could exploit them. By June it had been extended to about 150 more organizations running power, water, healthcare and telecom systems.</p>
+      <p>That is what supremacy looks like. The most capable AI in the world is American, and America gets to decide who uses it first.</p>
+      <h3 class="sub">Putin, in his own words</h3>
+      <p>Moscow saw this coming. In September 2017, speaking to Russian students, Vladimir Putin said:</p>
+      <blockquote><p>"Whoever becomes the leader in this sphere will become the ruler of the world."</p><cite>Vladimir Putin, September 2017</cite></blockquote>
+      <p>Nine years later his tone has changed from ambition to defense. At Moscow's AI Journey conference on November 26, 2026, he told the audience that "In Russia, we are betting on sovereign foundation models," and warned against depending on foreign systems where a "button" could be pressed "and everything stops working altogether." The foreign models he fears depending on are, overwhelmingly, American.</p>
+      <blockquote><p>"The situation has truly changed, and radically so."</p><cite>Vladimir Putin, AI Journey, Moscow, November 26, 2026 (TASS translation)</cite></blockquote>
+      <p>Five days later, at a VTB investment forum, he conceded the point that matters: "It is practically impossible to keep anything within a single corporation." Russia's plan is to catch the spillover. America's position is to produce it.</p>
+      <div class="fc"><b>Outlook</b><p>AI-driven productivity shows up first and biggest in U.S. numbers, widening the growth gap with Europe and Japan.</p></div>
       <details class="more"><summary>More info</summary><div class="mi">
+        <h3>Mythos and Project Glasswing</h3><ul><li>Announced April 7, 2026 by Anthropic; described as a general-purpose, unreleased frontier model.</li><li>Examples it found and that were patched: a 27-year-old OpenBSD flaw that let an attacker remotely crash a machine; a 16-year-old FFmpeg flaw in code automated tests had hit five million times; chained Linux kernel flaws that turned ordinary user access into full control.</li><li>On a standard cyber benchmark (CyberGym) it scored 83.1 percent, against 66.6 percent for Anthropic's previous top model.</li><li>Launch partners: Amazon Web Services, Apple, Broadcom, Cisco, CrowdStrike, Google, JPMorganChase, the Linux Foundation, Microsoft, NVIDIA and Palo Alto Networks, plus over 40 more organizations.</li><li>Anthropic committed up to $100 million in usage credits and $4 million in donations to open-source security groups.</li><li>June 2, 2026: access extended to about 150 more organizations in more than 15 countries, including critical infrastructure operators (Cybersecurity Dive).</li><li>Anthropic's stated view: the U.S. and its allies must keep a decisive lead in AI.</li></ul>
+        <h3>What Putin has said</h3><ul><li>September 2017, to Russian students: AI brings colossal opportunities and hard-to-predict threats, and the leader in it "will become the ruler of the world."</li><li>November 26, 2026, AI Journey conference: proposed updating Russia's national AI strategy to 2036, urged "sovereign foundation models," warned that models trained on foreign values push those values to millions of users, and cautioned against "shadow" use of foreign models at work (TASS).</li><li>December 1, 2026, VTB "Russia Calling!" forum: argued AI's benefits spread beyond any one company: "Corporations spend the money, and then it spreads throughout the world" (TASS).</li></ul>
+        
         <h3>Money</h3><ul><li>U.S. private AI investment was about $109 billion in 2024, versus about $9 billion in China and $4.5 billion in the U.K. (Stanford AI Index 2025).</li><li>The largest U.S. cloud companies are spending hundreds of billions of dollars a year on AI data centers.</li></ul>
         <h3>Models and chips</h3><ul><li>U.S. institutions produced 40 notable AI models in 2024, China 15, all of Europe 3 (Stanford AI Index 2025).</li><li>American firms design the large majority of AI accelerator chips in use worldwide.</li><li>Since 2022, U.S. export controls have restricted China's access to the most advanced chips and chipmaking tools.</li></ul>
         <h3>Building the base at home</h3><ul><li>The 2022 CHIPS and Science Act put about $52.7 billion behind U.S. chip manufacturing and research, plus a 25 percent investment tax credit.</li><li>Leading chipmakers are building advanced fabs in Arizona, Texas, Ohio and New York.</li></ul>
@@ -158,10 +178,10 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
     </section>
 
     <section id="industry">
-      <p class="kick">Trend</p>
+      <p class="kick">Industry</p>
       <h2>Industry: the factories are coming home</h2>
       <p>After decades of offshoring, the direction reversed. Spending on new U.S. factory construction roughly tripled between 2021 and 2024, by Census Bureau figures, led by semiconductors, batteries and electrical equipment. Supply chain shocks, tariffs and national security did what economists said could not be done.</p>
-      <div class="fc"><b>Trend forecast:</b><p>Reshoring and "friend-shoring" to Mexico and allies keep building. Skilled trades become the hot labor market of the decade.</p></div>
+      <div class="fc"><b>Outlook</b><p>Reshoring and "friend-shoring" to Mexico and allies keep building. Skilled trades become the hot labor market of the decade.</p></div>
       <details class="more"><summary>More info</summary><div class="mi">
         <h3>The numbers</h3><ul><li>Annual spending on new U.S. manufacturing construction went from under $100 billion in 2021 to more than $200 billion in 2024 (Census Bureau).</li><li>Most of that is computer chips, electronics, batteries and electrical equipment.</li></ul>
         <h3>Why it turned</h3><ul><li>Pandemic supply-chain shocks showed the cost of depending on one distant supplier.</li><li>Federal incentives: the CHIPS Act and clean-energy tax credits.</li><li>Tariffs and national-security rules pushed firms to shift production out of China.</li></ul>
@@ -172,11 +192,11 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
     </section>
 
     <section id="capital">
-      <p class="kick">Trend</p>
+      <p class="kick">Capital</p>
       <h2>Capital: the dollar still rules</h2>
       <p>Talk of de-dollarization is loud. The data is quiet. The dollar is on one side of about 88 percent of global currency trades (BIS) and makes up close to 58 percent of reported central bank reserves (IMF). No rival comes close: the euro is a distant second and the yuan sits in low single digits.</p>
       <p>Most of the world's largest companies by market value are American, and U.S. stock markets hold more than half of global equity value. Capital goes where returns and rule of law are. It keeps choosing America.</p>
-      <div class="fc"><b>Trend forecast:</b><p>In every crisis, money runs to the dollar. Expect that pattern to hold, whatever the headlines say.</p></div>
+      <div class="fc"><b>Outlook</b><p>In every crisis, money runs to the dollar. Expect that pattern to hold, whatever the headlines say.</p></div>
       <details class="more"><summary>More info</summary><div class="mi">
         <h3>The dollar</h3><ul><li>The dollar is on one side of close to 90 percent of all foreign exchange trades (BIS Triennial Survey).</li><li>It makes up roughly 57 to 58 percent of reported central bank reserves; the euro is about 20 percent and the Chinese yuan about 2 percent (IMF COFER).</li><li>Most global trade invoicing, commodity pricing and dollar borrowing outside the U.S. runs on it.</li></ul>
         <h3>Markets</h3><ul><li>U.S. companies make up more than half of global stock market value.</li><li>Most of the world's largest companies by market value are American.</li><li>The U.S. Treasury market is the deepest and most liquid bond market on earth.</li></ul>
@@ -187,11 +207,11 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
     </section>
 
     <section id="people">
-      <p class="kick">Trend</p>
+      <p class="kick">People</p>
       <h2>People: the best demographics of any major power</h2>
       <p>Demography is destiny, and the rivals are shrinking. China's population is falling and its fertility rate is near 1.0. South Korea is under 0.8. Japan, Italy and Germany are aging fast. The U.S. rate, around 1.6, is low but higher than every other great power, and immigration keeps the workforce growing.</p>
       <p>America still draws the world's ambitious: its universities dominate global rankings and immigrants found a large share of its most valuable startups.</p>
-      <div class="fc"><b>Trend forecast:</b><p>By mid-century the U.S. has a better ratio of workers to retirees than China. The labor gap becomes a power gap.</p></div>
+      <div class="fc"><b>Outlook</b><p>By mid-century the U.S. has a better ratio of workers to retirees than China. The labor gap becomes a power gap.</p></div>
       <details class="more"><summary>More info</summary><div class="mi">
         <h3>Births per woman (latest available)</h3><table class="tb"><thead><tr><th>Country</th><th class="n">Fertility rate</th></tr></thead><tbody><tr><td>United States</td><td class="n">about 1.6</td></tr><tr><td>European Union</td><td class="n">about 1.4</td></tr><tr><td>Japan</td><td class="n">about 1.2</td></tr><tr><td>China</td><td class="n">about 1.0</td></tr><tr><td>South Korea</td><td class="n">under 0.8</td></tr></tbody></table><p class="src">Replacement level is 2.1. Sources: CDC, Eurostat, national statistics offices, UN.</p>
         <h3>Population direction</h3><ul><li>China's population has fallen every year since 2022. The UN's medium projection has it falling by more than half by 2100.</li><li>The U.S. population is projected to keep growing through the century, mainly from immigration.</li></ul>
@@ -202,10 +222,10 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
     </section>
 
     <section id="geography">
-      <p class="kick">Trend</p>
+      <p class="kick">Place</p>
       <h2>Geography: the unbeatable map</h2>
       <p>Two oceans for moats. Friendly neighbors on both borders. The largest network of navigable rivers in the world through the most productive farmland on earth. America feeds itself and exports food, fuel and arms. Few powers in history have held a position this secure.</p>
-      <div class="fc"><b>Trend forecast:</b><p>As globalization frays and sea lanes grow risky, self-sufficiency becomes the ultimate advantage. America has it.</p></div>
+      <div class="fc"><b>Outlook</b><p>As globalization frays and sea lanes grow risky, self-sufficiency becomes the ultimate advantage. America has it.</p></div>
       <details class="more"><summary>More info</summary><div class="mi">
         <h3>Rivers and land</h3><ul><li>About 25,000 miles of commercially navigable inland waterways (U.S. Army Corps of Engineers), with the Mississippi system reaching deep into the farm belt.</li><li>Among the largest stocks of high-quality arable land on earth.</li><li>Farm exports of roughly $175 billion in 2024 (USDA).</li></ul>
         <h3>Water</h3><p>The Great Lakes hold about a fifth of the world's fresh surface water.</p>
@@ -216,7 +236,7 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
     </section>
 
     <section id="risks">
-      <p class="kick">Counter-trend</p>
+      <p class="kick">The risks</p>
       <h2>What could stop it</h2>
       <p>Ascendancy is not guaranteed. The threats are mostly self-inflicted:</p>
       <ul class="risk">
@@ -225,7 +245,7 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
         <li><strong>Power grid.</strong> AI and factories need electricity faster than permits allow new lines and plants. Building speed is now a strategic issue.</li>
         <li><strong>Overreach.</strong> Wars of choice and trade fights with allies can waste the advantage.</li>
       </ul>
-      <div class="fc"><b>Trend forecast:</b><p>The only power that can end America's rise is America. Watch Washington's handling of debt and energy permits as the leading indicators.</p></div>
+      <div class="fc"><b>Outlook</b><p>The only power that can end America's rise is America. Watch Washington's handling of debt and energy permits as the leading indicators.</p></div>
       <details class="more"><summary>More info</summary><div class="mi">
         <h3>Debt</h3><ul><li>Federal debt passed $36 trillion in 2025.</li><li>In fiscal 2024, net interest on the debt was larger than the defense budget (CBO).</li><li>The CBO projects debt held by the public rising from about 100 percent of GDP to near 120 percent within a decade.</li></ul>
         <h3>Trust and division</h3><p>Only around one in five Americans say they trust the federal government to do what is right most of the time (Pew Research). Low trust makes long-term projects like grid building and debt reform harder to pass and keep.</p>
@@ -239,15 +259,15 @@ html{scroll-padding-top:16px;scroll-behavior:smooth}
 
 <div class="bottom" id="bottom-line">
   <div class="wrap">
-    <p class="kick">Bottom line</p>
-    <h2>Bet on the trend, not the noise</h2>
-    <p>Energy independence, AI leadership, the world's reserve currency, a growing workforce and an unmatched map. No other nation holds more than one or two of these. America holds all five. The decline story sold well. The trend says ascendancy.</p>
+    <p class="kick">In short</p>
+    <h2>Read the data, not the headlines</h2>
+    <p>Energy independence, AI leadership, the world's reserve currency, a growing workforce and an unmatched map. No other nation holds more than one or two of these. America holds all five. The decline story sold well. The data says ascendancy.</p>
   </div>
 </div>
 
 <footer class="wrap">
-  <p>The Ascendancy Report &middot; v1.1 &middot; December 2026. Opinion and forecast, not investment advice.</p>
-  <p>Sources named in text: U.S. Energy Information Administration, Stanford HAI AI Index 2025, U.S. Census Bureau construction spending, Bank for International Settlements Triennial Survey, IMF COFER, UN World Population Prospects, Congressional Budget Office, USDA, U.S. Army Corps of Engineers, CDC, Eurostat, Pew Research Center, Lawrence Berkeley National Laboratory, National Foundation for American Policy, Deloitte and The Manufacturing Institute. Figures are rounded and reflect the latest published data at time of writing.</p>
+  <p>America Ascendant &middot; v2.0 &middot; December 2026. Opinion, not investment advice.</p>
+  <p>Sources named in text: Anthropic (Project Glasswing), TASS, Cybersecurity Dive, Fortune, U.S. Energy Information Administration, Stanford HAI AI Index 2025, U.S. Census Bureau construction spending, Bank for International Settlements Triennial Survey, IMF COFER, UN World Population Prospects, Congressional Budget Office, USDA, U.S. Army Corps of Engineers, CDC, Eurostat, Pew Research Center, Lawrence Berkeley National Laboratory, National Foundation for American Policy, Deloitte and The Manufacturing Institute. Figures are rounded and reflect the latest published data at time of writing.</p>
 </footer>
 <script>{const b=document.getElementById('xall'),ds=[...document.querySelectorAll('details.more')];
 const sync=()=>{b.textContent=ds.every(d=>d.open)?'Close all':'Open all'};
